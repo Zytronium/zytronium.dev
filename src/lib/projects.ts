@@ -3,7 +3,31 @@ import { Project } from '@/types/project';
 export const networkingProjectIds: Set<string> = new Set([]);
 
 export const projects: Project[] = [
-
+  {
+    id: 'ma.rs',
+    title: 'Ma.rs',
+    description:
+      'A desktop game written in Rust that takes place at an abandoned NASA base on Mars.',
+    fullDescription:
+      'Ma.rs, named as a pun on Rust files using `.rs` file extensions, is a desktop video ' +
+      'game for Windows, macOS, and Linux that takes place at an abandoned NASA base on Mars ' +
+      'in the 2050\'s. The backstory is that you are an astronaut from a mission to Mars that ' +
+      'established a temporary base on Mars for research purposes. The team finished its mission ' +
+      'and left the planet, but you managed to get left behind. Your goal is to survive and thrive ' +
+      'until you can signal for help and wait for rescue to arrive. At your disposal is a drivable ' +
+      'rover at the surface, as well as a rather large facility built during the mission, which ' +
+      'contains oxygen generators, atmospheric condensers (for water), solar power generators, ' +
+      'and gardens for food, all of which must be maintained to keep you alive.' +
+      '\n\n' +
+      'As of January 1st, 2027, the game is still in early development. One of the main goals of ' +
+      'this project is to use no AI code at all. So far, this goal has been a success. All code ' +
+      'and textures are created by me, and all audio tracks are human-made royalty free audio files.',
+    tags: ['Rust', 'Video Games', 'Bevy', 'SciFi'],
+    links: {
+      github: 'https://github.com/Zytronium/ma_rs',
+    },
+    image: '/images/project_thumbnails/ma.rs.webp'
+  },
   {
     id: 'badscript',
     title: 'BadScript - Interpreted Scripting Language',
